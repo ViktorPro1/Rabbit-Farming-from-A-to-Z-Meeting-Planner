@@ -1,0 +1,6 @@
+{
+  "name": "Кролівництво від А до Я — Планувальник зустрічей",
+  "description": "Робочий простір керівника проєкту для перетворення тем і нотаток зустрічей на впорядкований перелік завдань за розділами.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
